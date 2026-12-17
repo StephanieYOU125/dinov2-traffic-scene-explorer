@@ -1,0 +1,20 @@
+
+# Local research data
+/outputs/
+/data/
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Model weights and embeddings
+*.npy
+*.npz
+*.pth
+*.pt
+
+# IDE
+.vscode/
+.idea/
