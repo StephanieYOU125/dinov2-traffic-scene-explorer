@@ -65,8 +65,7 @@ A shared PCA projection was applied to visualize
 patch-level features across all six images.
 
 
-![Uploading patch_comparison.png…]()
-
+<img width="1500" height="2502" alt="patch_comparison" src="https://github.com/user-attachments/assets/a4b28386-d04f-4554-a4ef-97a21eab15d4" />
 
 *Figure 1. Original traffic scenes and their corresponding
 DINOv2 patch-level PCA visualizations.*
