@@ -65,7 +65,8 @@ A shared PCA projection was applied to visualize
 patch-level features across all six images.
 
 
-<img width="1500" height="2502" alt="patch_comparison" src="https://github.com/user-attachments/assets/a4b28386-d04f-4554-a4ef-97a21eab15d4" />
+<img width="1500" height="2502" alt="patch_comparison" src="https://github.com/user-attachments/assets/d882ef1e-ac6e-4a35-8ca7-ecd3325a747f" />
+
 
 *Figure 1. Original traffic scenes and their corresponding
 DINOv2 patch-level PCA visualizations.*
@@ -96,13 +97,13 @@ sampled from six video sequences.
 DINOv2 embeddings were extracted and analyzed using
 PCA, K-means, and Gaussian Mixture Models.
 
-<img width="2160" height="900" alt="clustering" src="https://github.com/user-attachments/assets/24a02c5e-ce15-410e-bb28-e0dc557e2b93" />
+<img width="2160" height="900" alt="clustering" src="https://github.com/user-attachments/assets/3d336446-2a39-4946-9479-89cfd96a50bf" />
 
 
 *Figure 2. PCA visualization of DINOv2 image embeddings
 with K-means and GMM cluster assignments.*
 
-<img width="1950" height="1170" alt="kmeans_gallery" src="https://github.com/user-attachments/assets/9971c1e1-c735-4cd5-aaf2-87b3c1026fb4" />
+<img width="1980" height="864" alt="cluster_stability" src="https://github.com/user-attachments/assets/b1273f8d-b4fd-4e6b-b381-11328f7866be" />
 
 
 *Figure 3. Representative images from K-means clusters.*
@@ -127,6 +128,7 @@ each video per trial.
 
 
 <img width="1980" height="864" alt="cluster_stability" src="https://github.com/user-attachments/assets/82b0a45c-2bb6-4922-8598-80225710bba3" />
+<img width="1950" height="1170" alt="kmeans_gallery" src="https://github.com/user-attachments/assets/5b9d47e2-fdbf-4ac2-ba09-376924097b85" />
 
 
 *Figure 4. Clustering separation and stability across
@@ -143,7 +145,7 @@ different numbers of clusters.*
 K-means with five clusters achieved the highest
 observed mean pairwise ARI among the tested configurations.
 
-<img width="1560" height="1248" alt="kmeans5_gallery" src="https://github.com/user-attachments/assets/96551f5c-3f14-41f7-80d7-f6dba87dfde2" />
+<img width="1950" height="1170" alt="kmeans_gallery" src="https://github.com/user-attachments/assets/d89d2689-1977-4350-8999-2fdea0eac520" />
 
 
 *Figure 5. Representative images from five K-means
